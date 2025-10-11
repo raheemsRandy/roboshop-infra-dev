@@ -10,5 +10,5 @@ data "aws_ssm_parameter" "frontend_alb_sg_id" {
   
 }
 data "aws_ssm_parameter" "aws_acm_certificate_arn" {
-  name = "/${var.project}/${var.environment}/aws_acm_certificate_arn"  
+  name = "/${var.project}/${var.environment}/acm_arn"  
 }
