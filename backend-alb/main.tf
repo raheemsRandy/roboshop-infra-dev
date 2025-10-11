@@ -24,7 +24,7 @@ resource "aws_lb_listener" "backend_alb" {
 
   default_action {
     type             = "fixed-response"
-    target_group_arn = aws_lb_target_group.front_end.arn
+
   
     fixed_response {
       content_type = "text/plain"
